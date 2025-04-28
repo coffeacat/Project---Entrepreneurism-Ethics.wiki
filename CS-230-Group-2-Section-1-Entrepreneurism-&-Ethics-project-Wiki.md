@@ -279,7 +279,7 @@ Powerful Management tools are available for the business to help with marketing 
   Knowing the nature of using AI for growth in the online world, our policies and rules will be pushed to all parties including us as a service to establish professionalism and a safe work environment. Resulting in the making of our Code of Conduct between the client and us as a service alongside our partners. Security Protocols will be made for all parties to maintain a stable relationship between the Lans.ai service, the providers of the AI tools, and our clients.[10]
 
 
-## Item 2 : Cultural Policy 
+## 2 : Cultural Policy 
 
 ### 2.A. Core Values
 LANS AI values inclusivity, accessibility, and support for small businesses. Their platform bridges the gap between technical skill and resource availability by offering a wide range of curated AI tools. They believe in creating equal opportunities in business by simplifying access to complex technologies, allowing users to focus on their vision while LANS AI handles the technical side.
@@ -295,7 +295,7 @@ LANS AI values inclusivity, accessibility, and support for small businesses. The
 - Effective
 - Driven by Purpose
 
-## Item 3 : Ethics Policy 
+##  3 : Ethics Policy 
 
 ### 3.A. Core Items:
 Lans AI’s ethics policy is grounded in five core principles: Fairness, by auditing our algorithms to prevent bias and ensure equal access to solutions regardless of background; Transparency, by clearly explaining how recommendations are generated and what data is used; Privacy, by collecting only essential data and securing it in compliance with regulations like the CCPA; Accountability, by maintaining human oversight in sensitive decisions and offering direct support to users; and Continuous Improvement, by regularly reviewing performance, stakeholder feedback, and fairness outcomes to evolve our practices responsibly.
@@ -320,11 +320,11 @@ Lans AI’s ethics policy is grounded in five core principles: Fairness, by audi
   Yale law graduate Denis Hirsch is a professor of law and computer science at Ohio State University where he teaches courses on the law, policy, privacy and ethics management of AI, as well as privacy law and property law. Hirsch is a known expert in the field of analysitcsHis 2020 Maryland Law Review article was one of the inspirations for a bill introduced in the US Senate: the Algorithmic Fairness Act of 2020. [13]
   Dennis Hirsch’s 2020 Maryland Law Review article was one of the inspirations for the Algorithmic Fairness Act of 2020, a bill introduced into the US Senate in 2020. An expert in law, ethics, and AI management, as well as having done over 100 scholarly presentations and talks done on these subjects, [13] Hirsch’s expertise offers a unique legal perspective in the enforcement and support of LANS.ai’s ethics policy, as well as the privacy and security concerns involving our clients and our use of AI.
 
-### 4. Youtube Presentation
+## 4. Youtube Presentation
 
 https://youtu.be/qFWFkJSzqlw
 
-### 5. References
+## 5. References
 
 [1] M. Hassenzahl and N. Tractinsky, "Visual Aesthetics," in The Encyclopedia of Human-Computer Interaction, 2nd ed., Interaction Design Foundation. [Online]. Available: https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/visual-aesthetics. [Accessed: 06-Mar-2025].
 
