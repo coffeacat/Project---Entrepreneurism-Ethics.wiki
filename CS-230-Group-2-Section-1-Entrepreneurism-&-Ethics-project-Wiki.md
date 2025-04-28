@@ -320,8 +320,11 @@ Lans AI’s ethics policy is grounded in five core principles: Fairness, by audi
   Yale law graduate Denis Hirsch is a professor of law and computer science at Ohio State University where he teaches courses on the law, policy, privacy and ethics management of AI, as well as privacy law and property law. Hirsch is a known expert in the field of analysitcsHis 2020 Maryland Law Review article was one of the inspirations for a bill introduced in the US Senate: the Algorithmic Fairness Act of 2020. [13]
   Dennis Hirsch’s 2020 Maryland Law Review article was one of the inspirations for the Algorithmic Fairness Act of 2020, a bill introduced into the US Senate in 2020. An expert in law, ethics, and AI management, as well as having done over 100 scholarly presentations and talks done on these subjects, [13] Hirsch’s expertise offers a unique legal perspective in the enforcement and support of LANS.ai’s ethics policy, as well as the privacy and security concerns involving our clients and our use of AI.
 
+### 4. Youtube Presentation
 
-### References
+https://youtu.be/qFWFkJSzqlw
+
+### 5. References
 
 [1] M. Hassenzahl and N. Tractinsky, "Visual Aesthetics," in The Encyclopedia of Human-Computer Interaction, 2nd ed., Interaction Design Foundation. [Online]. Available: https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/visual-aesthetics. [Accessed: 06-Mar-2025].
 
